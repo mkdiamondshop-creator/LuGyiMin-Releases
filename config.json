@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "minSupportedVersionCode": 1,
+  "latestVersionCode": 2,
+  "latestVersionName": "1.2.0",
+  "forceUpdate": false,
+  "apkUrl": "https://github.com/mkdiamondshop-creator/LuGyiMin-Releases/releases/download/v1.2.0/lugyi-min.apk",
+  "updateMessage": "A new version is available.",
+  "killMessage": "App temporarily unavailable. Please try again later."
+}
