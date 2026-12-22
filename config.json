@@ -1,10 +1,18 @@
 {
   "enabled": true,
   "minSupportedVersionCode": 1,
-  "latestVersionCode": 3,
-  "latestVersionName": "1.2.1",
+  "latestVersionCode": 4,
+  "latestVersionName": "1.2.2",
   "forceUpdate": false,
-  "apkUrl": "https://github.com/mkdiamondshop-creator/LuGyiMin-Releases/releases/download/v1.2.1/lugyi-min.apk",
+  "apkUrl": "https://github.com/mkdiamondshop-creator/LuGyiMin-Releases/releases/download/v1.2.2/lugyi-min.apk",
   "updateMessage": "A new version is available.",
-  "killMessage": "App temporarily unavailable. Please try again later."
+  "killMessage": "App temporarily unavailable. Please try again later.",
+  "adsEnabled": true,
+  "exoclickZoneId": "6144410",
+  "sponsorBanner": {
+    "enabled": false,
+    "imageUrl": "",
+    "clickUrl": "",
+    "title": "Sponsor"
+  }
 }
