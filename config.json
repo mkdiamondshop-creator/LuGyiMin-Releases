@@ -1,14 +1,22 @@
 {
   "enabled": true,
   "minSupportedVersionCode": 1,
-  "latestVersionCode": 6,
-  "latestVersionName": "1.2.4",
+  "latestVersionCode": 7,
+  "latestVersionName": "1.2.5",
   "forceUpdate": false,
-  "apkUrl": "https://github.com/mkdiamondshop-creator/LuGyiMin-Releases/releases/download/v1.2.4/lugyi-min.apk",
-  "updateMessage": "A new version is available.",
-  "killMessage": "App temporarily unavailable. Please try again later.",
+  "apkUrl": "https://github.com/mkdiamondshop-creator/LuGyiMin-Releases/releases/download/v1.2.5/lugyi-min.apk",
+  "updateMessage": "Version အသစ် ရရှိနိုင်ပါပြီ။",
+  "killMessage": "App ကို ခေတ္တ ရပ်ဆိုင်းထားပါသည်။ နောက်မှ ထပ်စမ်းပါ။",
   "adsEnabled": true,
   "exoclickZoneId": "6146688",
+  "interstitialZoneId": "6147418",
+  "telegramUrl": "https://t.me/LuGyiMinOfficial",
+  "downloadPolicy": {
+    "freeDailyLimit": 10,
+    "freeDirectLimit": 5,
+    "interstitialUnlockEnabled": true,
+    "windowHours": 24
+  },
   "sponsorBanner": {
     "enabled": false,
     "imageUrl": "",
